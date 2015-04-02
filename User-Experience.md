@@ -1,1 +1,1 @@
-(placeholder)
+First rule of user experience: If you have to explain the design or function to the user, it isn't a good experience. Designs should convey actions to the user without any other instruction. If something is confusing or cannot be determined at first glance, the design or function should be rethought.
